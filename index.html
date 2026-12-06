@@ -1,60 +1,2149 @@
-<section class="contact-section">
-    <h1>
-        Please Contact Anoop Bandu Meshram to plan your life goal
-    </h1>
+<!DOCTYPE html>
 
-    <p>
-        Anoop Bandu Meshram is an insurance consultant with Bajaj Life Insurance and
-        has expertise in tax consultant and financial planning.
-    </p>
 
-    <p>
-        You can connect with Anoop Bandu Meshram
-    </p>
+	
+		 <!-- Kailas -->
+			<!DOCTYPE HTML>
+			<head>
+				<meta charset="UTF-8">
+				<meta http-equiv="X-UA-Compatible" content="IE=edge">
+				<meta name="viewport" content="width=device-width, initial-scale=1.0">
+				<meta name="robots" content="noindex,nofollow"/>  <!-- MRKT-2121 -->
+				<title>Policy Details</title>
+				<link href="../css/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+				<link href="../css/css/style.css" rel="stylesheet" type="text/css" />
+				<link href="../css/style-policy.css" rel="stylesheet" type="text/css" />
+				<link rel="shortcut icon" href="../images/img/favicon-16x16.png" />
 
-    <div class="contact-info">
-        <p>📞 8999053974</p>
-        <p>✉️ anoop.meshram@bajajlifeinsurance.com</p>
-    </div>
-</section>
+	<style>
 
-<style>
-.contact-section{
-    background: linear-gradient(90deg,#0077b6,#29a3d9);
-    color:#fff;
-    padding:80px 10%;
+.loader {
+    width: 100%;
+    height: 100%;
+    /*background: #0072bc;
+    background-color: rgba(0, 114, 188, 0.9);*/
+    background-color: rgba(0, 0, 0, 0.8);
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 9995;
 }
 
-.contact-section h1{
-    font-size:48px;
-    font-weight:700;
-    line-height:1.2;
-    margin-bottom:30px;
+.loader svg {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
 }
 
-.contact-section p{
-    font-size:22px;
-    line-height:1.8;
-    margin-bottom:20px;
+#layer1,
+#layer2 {
+    visibility: hidden;
 }
 
-.contact-info{
-    margin-top:40px;
+.loader svg .path {
+    stroke-dasharray: 260;
+    stroke-dashoffset: 260;
+    /*animation: dash 5s linear infinite;*/
 }
 
-.contact-info p{
-    font-size:24px;
-    margin-bottom:15px;
+.loader .loaderCenter {
+    /*  position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+    transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -moz-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    -o-transform: translateY(-50%); */
 }
 
-@media(max-width:768px){
-    .contact-section h1{
-        font-size:32px;
+.loaderCenter h3 {
+    /*color: rgba(0, 0, 0, .3);
+    color: rgba(0, 0, 0, .7);*/
+    color:#0072bc;
+    font-size: 5em;
+    font-weight: bolder;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+.loaderCenter h3:before {
+    content: attr(data-text);
+    position: absolute;
+    overflow: hidden;
+    max-width: 10em;
+    white-space: nowrap;
+    color: #fff;
+    -webkit-animation: mainloading 3s linear infinite;
+    animation: mainloading 3s linear infinite;
+    /*	border:none;
+	border-radius:30%;
+*/
+}
+
+@keyframes mainloading {
+    0% {
+        max-width: 0;
     }
+}
 
-    .contact-section p,
-    .contact-info p{
-        font-size:18px;
+@-webkit-keyframes mainloading {
+    0% {
+        max-width: 0;
     }
 }
 </style>
+			</head>
+
+			<body class="sectionbg">
+			<!--LF-691 Unit code of policy, Renewal Date, Maturity Value excluding payout in policy details tab Aman Agrawal 11-04-2024-->
+			<input type="hidden" id="policy_val" value=" ">
+			<input type="hidden" id="lead_val" value=" ">
+			<input type="hidden" id="app_val" value=" ">
+			<input type="hidden" id="tab_selected" value=" ">
+
+				<header>
+					<nav class="navbar navbar-light "><!-- IB-505- pawan- Added bg-grey, removed bg-blue -->
+						<a class="navbar-brand" href="/">
+							<div class="container">
+								<img src="../images/img/brand-logo.png" class="d-inline-block align-top" alt="" style="height: 100px;">
+							</div>
+						</a>
+						<div class="heading">
+							<h2 class="text-center text-blue">Policy Details</h2>
+							<!-- IB-505- pawan- Added bg-blue, removed bg-white -->
+						</div>
+					</nav>
+				</header>
+
+				<div class="loader">
+	<div class="loaderCenter">
+		<h3 data-text="Life Goals Loading">Life Goals Loading...</h3>
+	</div>
+</div>
+				<section class="policyDetails newTabContent my-5 mx-1">
+					<div class="container-fluid">
+						<div class="InfoCardRow p-0 table-responsive rhWeekReview policyTab mb-4">
+							<table class="table">
+								<thead>
+									<tr>
+										<!--  <th scope="col">Weekly Review</th>-->
+										<th scope="col">Policy Reference No.</th>
+										<th scope="col">DOC</th>
+										<th scope="col">Policy Status</th>
+										<th scope="col">Sum Assured</th>
+										<th scope="col">Full Term Premium</th>
+										<th scope="col">Premium Amount</th>
+									</tr>
+								</thead>
+								<tbody class="px-2" id="weeklyReviewRh">
+								<!--
+									<tr class="policyHolderClick">
+										<td>0361029568</td>
+										<td>28-MAR-19</td>
+										<td><span class="cell ">ISSUED</span></td>
+										<td>100000</td>
+										<td>15</td>
+										<td>12190</td>
+									</tr>
+									<tr class="policyHolderClick">
+										<td>0361029568</td>
+										<td>28-MAR-19</td>
+										<td><span class="cell ">REJECTED</span></td>
+										<td>100000</td>
+										<td>15</td>
+										<td>12190</td>
+									</tr>
+									<tr class="policyHolderClick">
+										<td>0361029568</td>
+										<td>28-MAR-19</td>
+										<td><span class="cell ">REJECTED</span></td>
+										<td>100000</td>
+										<td>15</td>
+										<td>12190</td>
+									</tr>
+									<tr class="policyHolderClick">
+										<td>0361029568</td>
+										<td>28-MAR-19</td>
+										<td><span class="cell ">REJECTED</span></td>
+										<td>100000</td>
+										<td>15</td>
+										<td>12190</td>
+									</tr>
+									-->
+								</tbody>
+							</table>
+						</div>
+						<nav aria-label="Page navigation m-auto example">
+							<ul class="pagination">
+								<li class="page-item">
+									<a class="page-link" href="#" aria-label="Previous">
+										<span aria-hidden="true">&laquo;</span>
+										<span class="sr-only">Previous</span>
+									</a>
+								</li>
+								<li class="page-item"><a class="page-link" href="#">1</a></li>
+								<li class="page-item"><a class="page-link" href="#">2</a></li>
+								<li class="page-item"><a class="page-link" href="#">3</a></li>
+								<li class="page-item">
+									<a class="page-link" href="#" aria-label="Next">
+										<span aria-hidden="true">&raquo;</span>
+										<span class="sr-only">Next</span>
+									</a>
+								</li>
+
+							</ul>
+						</nav>
+					</div>
+
+				</section>
+				<section class="DetailsTab">
+					<div class="newTabContent">
+						<div class="container">
+							<ul class="nav nav-pills mainTab" id="pills-tab" role="tablist">
+								<li class="nav-item">
+									<a class="nav-link active" id="Goalsetting-tab" data-toggle="pill"
+										href="#Goalsetting" role="tab" aria-controls="Goalsetting"
+										aria-selected="true">Policy Details</a>
+								</li>
+								<li class="nav-item">
+									<a class="nav-link" id="Approval-tab" data-toggle="pill" href="#Approval" role="tab"
+										aria-controls="Approval" aria-selected="false">Policy Holder Details</a>
+								</li>
+								<li class="nav-item">
+									<a class="nav-link" id="Review-tab" data-toggle="pill" href="#Review" role="tab"
+										aria-controls="Review" aria-selected="false">Other
+										Details</a>
+								</li>
+
+							</ul>
+						</div>
+						<div class="tab-content" id="pills-tabContent">
+							<div class="tab-pane fade show active" id="Goalsetting" role="tabpanel"
+								aria-labelledby="Goalsetting-tab">
+								<div class="container">
+									<div class="InfoCardRow mt-top">
+										<form class="Submission-form" method="post">
+											<div class="dueCard HouseholdHighlight">
+												<div class="row g-0">
+													<div class="col-md-3 p-0">
+														<ul class="nav nav-tabs tabs-left sideways border-0 p-2"
+															id="sub-tabs" role="tablist">
+															<li class="nav-item"><a class="nav-link active"
+																	id="thisMonthtab" href="#thisMonth"
+																	aria-current="true" data-toggle="tab">Policy
+																	Details</a></li>
+
+															<li class="nav-item"><a class="nav-link" id="customeDatetab"
+																	href="#customeDate" onclick="fund_details('truee')" data-toggle="tab">Fund
+																	Details <span id="LastBusinessDay"></span></a></li>
+															<li class="nav-item"><a class="nav-link"
+																	id="lapseTrackertab" onclick="cover_details('truee')"href="#lapseTracker"
+																	data-toggle="tab">Cover/Rider Details</a></li>
+															<li class="nav-item"><a class="nav-link"
+																	id="otherDetailsTab" onclick="other_details('truee')" href="#otherDetails"
+																	data-toggle="tab">Other
+																	Details</a></li>
+															<li class="nav-item"><a class="nav-link"
+																	id="AssignmentDetailsTab" onclick="other_details('truee')" href="#AssignmentDetails"
+																	data-toggle="tab">Assignment
+																	Details</a></li>
+
+														</ul>
+													</div>
+													<div class="col-md-9 tab-content" id="sub-tabContent">
+														<div class="tab-pane fade show active" id="thisMonth"
+															role="tabpanel" aria-labelledby="thisMonthtab">
+															<div class="row">
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name1" class="form-control"
+																			type="text" placeholder="Policy No" required disabled>
+																		<label for="form_name1">Policy No</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name2" class="form-control"
+																			type="text" placeholder="Sum Assured" required disabled>
+																		<label for="form_name2">Sum Assured</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name3" class="form-control"
+																			type="text" placeholder="Premium Term" required disabled>
+																		<label for="form_name3">Premium Term</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name4" class="form-control"
+																			type="text" placeholder="Policy Holder Name" required disabled>
+																		<label for="form_name4">Policy Holder
+																			Name</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name5" class="form-control"
+																			type="text" placeholder="Policy Holder DOB" required disabled>
+																		<label for="form_name5">Policy Holder
+																			DOB</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name6" class="form-control"
+																			type="text" placeholder="Insured Person Name" required disabled>
+																		<label for="form_name6">Insured Person
+																			Name</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name7" class="form-control"
+																			type="text" placeholder="Insured Person DOB" required disabled>
+																		<label for="form_name7">Insured Person
+																			DOB</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name8" class="form-control"
+																			type="text" placeholder="Nominee Name" required disabled>
+																		<label for="form_name8">Nominee Name</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name9" class="form-control"
+																			type="text" placeholder="Nominee DOB" required disabled>
+																		<label for="form_name9">Nominee DOB</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name10" class="form-control"
+																			type="text" placeholder="IP Relation With" required disabled>
+																		<label for="form_name10">IP Relation
+																			With</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name11" class="form-control"
+																			type="text" placeholder="Installment Premium" required disabled>
+																		<label for="form_name11">Installment
+																			Premium</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name12" class="form-control"
+																			type="text" placeholder="Product Name" required disabled>
+																		<label for="form_name12">Product Name</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name13" class="form-control"
+																			type="text" placeholder="Date Of Commencement" required disabled>
+																		<label for="form_name13">Date Of
+																			Commencement</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name14" class="form-control"
+																			type="text" placeholder="Renewal Due Date" required disabled>
+																		<label for="form_name14">Renewal Due Date</label><!--LF-691-->
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name15" class="form-control"
+																			type="text" placeholder="Policy Status" required disabled>
+																		<label for="form_name15">Policy Status</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name16" class="form-control"
+																			type="text" placeholder="Total Suspense Amount" required disabled>
+																		<label for="form_name16">Total Suspense
+																			Amount</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name17" class="form-control"
+																			type="text" placeholder="Branch Code" required disabled>
+																		<label for="form_name17">Branch Code</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name18" class="form-control"
+																			type="text" placeholder="Bonus Amount" required disabled>
+																		<label for="form_name18">Bonus Amount</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name19" class="form-control"
+																			type="text" placeholder="Benifit Term" required disabled>
+																		<label for="form_name19">Benifit Term</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name20" class="form-control"
+																			type="text" placeholder="Booking Frequency" required disabled>
+																		<label for="form_name20">Booking
+																			Frequency</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name21" class="form-control"
+																			type="text" placeholder="Product code" required disabled>
+																		<label for="form_name21">Product code</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name22" class="form-control"
+																			type="text" placeholder="Policy Holder's CP Id" required disabled>
+																		<label for="form_name22">Policy Holder's CP
+																			Id</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name23" class="form-control"
+																			type="text" placeholder="DND/NDNC STATUS" required disabled>
+																		<label for="form_name23">DND/NDNC STATUS</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name24" class="form-control"
+																			type="text" placeholder="Unclaimed Value" required disabled>
+																		<label for="form_name24">Unclaimed Value</label>
+																	</div>
+																</div>
+															</div>
+
+
+
+														</div>
+														<div class="tab-pane" id="customeDate" role="tabpanel"
+															aria-labelledby="customeDatetab">
+
+															<div class="card-body table-responsive">
+																<table class="table rhWeekReview table-bordered">
+																	<thead>
+																		<tr>
+																			<th scope="col">Fund Name</th>
+																			<th scope="col">Appointmnet (%)</th>
+																			<th scope="col">Last Bid Price</th>
+																			<th scope="col">Units</th>
+																			<th scope="col">Acc Value</th>
+																		</tr>
+																	</thead>
+																	<tbody id="funddtls">
+																		
+
+																	</tbody>
+																</table>
+															</div>
+
+														</div>
+														<div class="tab-pane" id="lapseTracker" role="tabpanel"
+															aria-labelledby="lapseTrackertab">
+															<div class="card-body table-responsive">
+																<table class="table rhWeekReview table-bordered">
+																	<thead>
+																		<tr>
+																			<th scope="col">Cover Code</th>
+																			<th scope="col">Cover Description</th>
+																			<th scope="col">Cover Status Date</th>
+																			<th scope="col">Sum Insured</th>
+																			<th scope="col">Benefit Term</th>
+																			<th scope="col">Premium Term</th>
+																			<th scope="col">Entry Age</th>
+																		</tr>
+																	</thead>
+																	<tbody id="coverdtls">
+																		<!--<tr>
+																			<td scope="row">23445</td>
+																			<td scope="row">Bajaj Allianz Life Critical
+																				Long Term Health Care Plus</td>
+																			<td>28-Mar-2019</td>
+																			<td>100000</td>
+																			<td>15</td>
+																			<td>15</td>
+																			<td>28</td>
+																		</tr>-->
+
+																	</tbody>
+																</table>
+															</div>
+														</div>
+														<div class="tab-pane" id="otherDetails" role="tabpanel"
+															aria-labelledby="otherDetailsTab">
+															<div class="card-body table-responsive">
+																<table class="table rhWeekReview table-bordered">
+																	<thead>
+																		<tr>
+																			<th scope="col">DOM</th>
+																			<th scope="col">PREMIUM DUE</th>
+																			<th scope="col">FUP</th>
+																			<th scope="col">SURRENDER VALUE</th>
+																			<th scope="col">AMV</th>
+																			<th scope="col">MATURITY VALUE</th>
+																		</tr>
+																	</thead>
+																	<tbody id="otherdtls">
+																		<!--<tr>
+																			<td scope="row">
+																				<input class="form-control" type="date"
+																					value="28-Mar-19" required>
+																			</td>
+																			<td scope="row">
+																				<input class="form-control"
+																					type="number" value="12234"
+																					required>
+																			</td>
+																			<td>
+																				<input class="form-control" type="date"
+																					value="30-Mar-19" required>
+																			</td>
+																			<td>
+																				<input class="form-control"
+																					type="number" value="12234"
+																					required>
+																			</td>
+																			<td>
+																				<input class="form-control"
+																					type="number" value="12234"
+																					required>
+																			</td>
+																			<td>
+																				<input class="form-control"
+																					type="number" value="12234"
+																					required>
+
+																			</td>
+																		</tr>-->
+
+																	</tbody>
+																</table>
+															</div>
+														</div>
+														<div class="tab-pane" id="AssignmentDetails" role="tabpanel"
+															aria-labelledby="AssignmentDetailsTab">
+															<div class="row">
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name25" class="form-control"
+																			type="number" required disabled>
+																		<label for="form_name25">Assignment Cp
+																			Id</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name26" class="form-control"
+																			type="number" placeholder="" required disabled>
+																		<label for="form_name26">Beneficiary
+																			Name</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name27" class="form-control"
+																			type="text" placeholder="" required disabled>
+																		<label for="form_name27">Assignment Type</label>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</form>
+									</div>
+								</div>
+							</div>
+
+							<div class="tab-pane fade" id="Approval" role="tabpanel" aria-labelledby="Approval-tab">
+								<div class="container">
+									<div class="InfoCardRow mt-top">
+										<form class="Submission-form" method="post">
+											<div class="dueCard HouseholdHighlight">
+												<div class="row g-0">
+													<div class="col-md-3 p-0">
+														<ul class="nav nav-tabs tabs-left sideways border-0 p-2"
+															id="sub-tabs2" role="tablist">
+															<li class="nav-item"><a class="nav-link active"
+																	id="holderAddresstab" href="#holderAddress"
+																	aria-current="true" data-toggle="tab">Policy
+																	Holder Address Details</a></li>
+															<!--<li class="nav-item"><a class="nav-link"
+																	id="coverDetailstab" href="#coverDetails"
+																	data-toggle="tab">Cover/Rider Details</a></li>-->
+
+														</ul>
+													</div>
+													<div class="col-md-9 tab-content" id="sub-tabContent2">
+														<div class="tab-pane fade show active" id="holderAddress"
+															role="tabpanel" aria-labelledby="holderAddresstab">
+															<div class="row">
+																<div class="col-md-12 col-sm-12 col-12">
+																	<div class="form-group">
+																		<input id="form_name28" class="form-control"
+																			type="text" required disabled>
+																		<label for="form_name28">Address Line 1</label>
+																	</div>
+																</div>
+																<div class="col-md-12 col-sm-12 col-12">
+																	<div class="form-group">
+																		<input id="form_name29" class="form-control"
+																			type="text" required disabled>
+																		<label for="form_name29">Address Line 2</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name30" class="form-control"
+																			type="tel" placeholder="" required disabled>
+																		<label for="form_name30">Telephone</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name31" class="form-control"
+																			type="tel" placeholder="" required disabled>
+																		<label for="form_name31">Mobile Number</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name32" class="form-control"
+																			type="text" placeholder="" required disabled>
+																		<label for="form_name32">Fax</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name33" class="form-control"
+																			type="email" placeholder="" required disabled>
+																		<label for="form_name33">Email ID</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name34" class="form-control"
+																			type="number" placeholder="" required disabled>
+																		<label for="form_name34">Pincode</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name35" class="form-control"
+																			type="text" placeholder="" required disabled>
+																		<label for="form_name35">Address 3</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name36" class="form-control"
+																			type="text" placeholder="" required disabled>
+																		<label for="form_name36">Address 4</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name37" class="form-control"
+																			type="text" placeholder="" required disabled>
+																		<label for="form_name37">Address 5</label >
+																	</div>
+																</div>
+															</div>
+														</div><!--
+														<div class="tab-pane" id="coverDetails" role="tabpanel"
+															aria-labelledby="coverDetailstab">
+															<div class="card-body table-responsive">
+																<table class="table rhWeekReview table-bordered">
+																	<thead>
+																		<tr>
+																			<th scope="col">Cover Code</th>
+																			<th scope="col">Cover Description</th>
+																			<th scope="col">Cover Status Date</th>
+																			<th scope="col">Sum Insured</th>
+																			<th scope="col">Benefit Term</th>
+																			<th scope="col">Premium Term</th>
+																			<th scope="col">Entry Age</th>
+																		</tr>
+																	</thead>
+																	<tbody>
+																		<tr>
+																			<td scope="row">23445</td>
+																			<td scope="row">Bajaj Allianz Life Critical
+																				Long Term Health Care Plus</td>
+																			<td>28-Mar-2019</td>
+																			<td>100000</td>
+																			<td>15</td>
+																			<td>15</td>
+																			<td>28</td>
+																		</tr>
+
+																	</tbody>
+																</table>
+															</div>
+														</div>-->
+													</div>
+												</div>
+											</div>
+										</form>
+									</div>
+								</div>
+							</div>
+
+							<div class="tab-pane fade" id="Review" role="tabpanel" aria-labelledby="Review-tab">
+								<div class="container">
+									<div class="InfoCardRow mt-top">
+										<form class="Submission-form" method="post">
+											<div class="dueCard HouseholdHighlight">
+												<div class="row g-0">
+													<div class="col-md-3 p-0">
+														<ul class="nav nav-tabs tabs-left sideways border-0 p-2"
+															id="sub-tabs" role="tablist">
+															<li class="nav-item"><a class="nav-link active"
+																	id="complainttab" onclick="complaint_details('truee')" href="#complaint"
+																	aria-current="true"
+																	data-toggle="tab">Request/Complaint Details</a></li>
+
+															<li class="nav-item"><a class="nav-link" id="loantab"
+																	href="#loan" onclick="loan_details('truee')" data-toggle="tab">Loan Enquiry</a></li>
+															<li class="nav-item"><a class="nav-link"
+																	id="AgentDetailstab" onclick="agent_details('truee')" href="#AgentDetails"
+																	data-toggle="tab">Agent Details</a></li>
+															<li class="nav-item"><a class="nav-link"
+																	id="otherDetails3Tab" onclick="other_details('truee')" href="#otherDetails3"
+																	data-toggle="tab">Other
+																	Details</a></li>
+															<li class="nav-item"><a class="nav-link"
+																	id="AssignmentDetails2Tab"
+																	onclick="other_details('truee')"
+																	href="#AssignmentDetails2"
+																	data-toggle="tab">Assignment
+																	Details</a></li>
+
+														</ul>
+													</div>
+													<div class="col-md-9 tab-content" id="sub-tabContent">
+														<div class="tab-pane fade show active" id="complaint"
+															role="tabpanel" aria-labelledby="complainttab">
+															<div class="card-body table-responsive">
+																<table class="table rhWeekReview table-bordered">
+																	<thead>
+																		<tr>
+																			<th scope="col">Branch Code</th>
+																			<th scope="col">Request No</th>
+																			<th scope="col">Request Date</th>
+																			<th scope="col">Request Description</th>
+																			<th scope="col">Mobile No</th>
+																			<th scope="col">User Comment</th>
+																			<th scope="col">Request Statu</th>
+																			<th scope="col">FLC Reason</th>
+																		</tr>
+																	</thead>
+																	<tbody id="complaintdtls">
+																		<!--<tr>
+																			<td scope="row">No Details Found</td>
+																			<td scope="row"></td>
+																			<td scope="row"></td>
+																			<td scope="row"></td>
+																			<td scope="row"></td>
+																			<td scope="row"></td>
+																			<td scope="row"></td>
+																			<td scope="row"></td>
+																		</tr>-->
+
+																	</tbody>
+																</table>
+															</div>
+
+
+														</div>
+														<div class="tab-pane" id="loan" role="tabpanel"
+															aria-labelledby="loantab">
+															<div class="row">
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name38" class="form-control"
+																			type="text" required disabled>
+																		<label for="form_name38">Max Loan Limit</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name39" class="form-control"
+																			type="text" placeholder="" required disabled>
+																		<label for="form_name39">Quoation Valid
+																			Upto</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name40" class="form-control"
+																			type="text" required disabled>
+																		<label for="form_name40">O/S Policy Loan</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name41" class="form-control"
+																			type="text" placeholder="" required disabled>
+																		<label for="form_name41">O/S Intrest on
+																			Loan</label>
+																	</div>
+																</div>
+															</div>
+														</div>
+														<div class="tab-pane" id="AgentDetails" role="tabpanel"
+															aria-labelledby="AgentDetailstab">
+															<div class="card-body table-responsive">
+																<table class="table rhWeekReview table-bordered">
+																	<thead>
+																		<tr>
+																			<th scope="col">Agent Code</th>
+																			<th scope="col">Agent Name</th>
+																			<th scope="col">Branch Code</th>
+																			<th scope="col">Stm CODE</th>
+																			<th scope="col">Stm Name</th>
+																			<th scope="col">Status</th>
+																			<th scope="col">Address</th>
+																			<th scope="col">Phone</th>
+																			<th scope="col">Unit Code</th><!--LF-691-->
+																		</tr>
+																	</thead>
+																	<tbody id="agentdtls">
+																		<!--<tr>
+																			<td scope="row">23445</td>
+																			<td scope="row">Piyush Piyush</td>
+																			<td>D5C</td>
+																			<td>1100147881</td>
+																			<td>KRISHNA CHANDRA DIWAN (KUMAWAT)</td>
+																			<td>ACTIVE</td>
+																			<td>Bajaj Allianz Life Critical
+																				Long Term Health Care Plus</td>
+																			<td>7898767876</td>-->
+																		</tr>
+
+																	</tbody>
+																</table>
+															</div>
+														</div>
+														<div class="tab-pane" id="otherDetails3" role="tabpanel"
+															aria-labelledby="otherDetails3Tab">
+															<div class="card-body table-responsive">
+																<table class="table rhWeekReview table-bordered">
+																	<thead>
+																		<tr>
+																			<th scope="col">DOM</th>
+																			<th scope="col">PREMIUM DUE</th>
+																			<th scope="col">FUP</th>
+																			<th scope="col">SURRENDER VALUE</th>
+																			<th scope="col">AMV</th>
+																			<th scope="col">MATURITY VALUE</th>
+																		</tr>
+																	</thead>
+																	<tbody id="otherdtls2">
+																		
+																	</tbody>
+																</table>
+															</div>
+														</div>
+														<div class="tab-pane" id="AssignmentDetails2" role="tabpanel"
+															aria-labelledby="AssignmentDetails2Tab">
+															<div class="row">
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name42" class="form-control"
+																			type="number" required disabled>
+																		<label for="form_name42">Assignment Cp
+																			Id</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name43" class="form-control"
+																			type="number" placeholder="" required disabled>
+																		<label for="form_name43">Beneficiary
+																			Name</label>
+																	</div>
+																</div>
+																<div class="col-md-4 col-sm-6 col-12">
+																	<div class="form-group">
+																		<input id="form_name44" class="form-control"
+																			type="text" placeholder="" required disabled>
+																		<label for="form_name44">Assignment Type</label>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</form>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="buttons text-center mt-3" id="AMActivitySubmissionRow">
+						<button type="button" class="btn button-orange" onclick="window.close()" >Close</button>
+					</div>
+				</section>
+
+				<!-- Footer-->
+
+				<!--script-->
+				<script type="text/javascript" src="../js/new_js/jquery.min.js"></script>
+				<script type="text/javascript" src="../js/new_js/bootstrap.min.js"></script>
+				<script type="text/javascript" src="../js/new_js/main.js"></script>
+				<script type="text/javascript" src="../js/custom.js"></script>
+
+				<script>
+
+				function loaderToggle(status) {
+					if (status == true) {
+						$(".loader").fadeIn(300);
+					} else {
+						$(".loader").fadeOut(300);
+					}
+				}
+
+				function getParameterByName(name, url = window.location.href) {
+					name = name.replace(/[\[\]]/g, '\$&');
+					var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+					results = regex.exec(url);
+					if (!results) return null;
+					if (!results[2]) return '';
+					return decodeURIComponent(results[2].replace(/\+/g, ' '));
+				}
+
+				function datatrigger(text){
+			
+					if (text.includes('rejected')) {
+					    return 'reject';
+ 					}
+ 					else if (text.includes('pending')) {
+ 					    return 'pending';
+ 					}
+ 					else if (text.includes('approved')) {
+ 					    return "approved";
+  					}
+  					else if (text.includes('ISSUED')) {
+  					    return "approved";
+  					}
+  					else if (text.includes('submitted')) {
+  					    return 'pending';
+ 					}
+  					else if (text.includes('resubmitted')) {
+  					    return 'tobeVerify';
+  					}
+  					else if (text.includes('auto-approved')) {
+   					    return 'reviewed';
+					}
+					else  {
+   						return 'reviewed';
+					}
+				}
+				
+				function fund_details(value){
+					policy_data = document.getElementById("policy_val").value;
+					var source = sessionStorage.getItem(policy_data);
+					if(source=="NGIN"){
+						fund_detailsNgin(value)
+					}else{
+						fund_detailsOpus(value)
+					}
+					
+				}
+				
+				function fund_detailsNgin(value){
+
+				policy_data = document.getElementById("policy_val").value;
+				//LF-583
+				var lead_no = document.getElementById("lead_val").value ;
+				var app_no  = document.getElementById("app_val").value ;
+				document.getElementById("tab_selected").value="fund_details";
+
+				var requestData1 = {
+  "request_source": "CRM",
+  "policy_no": policy_data,
+  "user_id": ""
+};
+
+				if(value=="truee"){
+					loaderToggle(true);
+				}
+
+				console.log("Json Test: >>>> " + JSON.stringify(requestData1));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtil/getNginFundDtlsOsb",
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData1),
+							success : function(data) {
+								var trHTML2 = '';
+
+								try{
+
+								
+								$('#funddtls').empty();
+								var total_val = 0;
+								
+								
+								$
+										.each(
+												data.fund_details,
+												function(index, value) {
+													
+													trHTML2 += '<tr> <td scope="row">'
+															+ data.fund_details[index].fund_name //lead_no
+															+ '</td> <td scope="row">'
+															+ data.fund_details[index].premium_redirection //mode
+															+ '</td> <td>'
+															+ data.fund_details[index].unit_value //status
+															+ '</span></td> <td>'
+															+ data.fund_details[index].total_fund_units //expected_date_closure
+															+ '</td> <td>'
+															+ data.fund_details[index].total_fund_value //expected_date_closure
+															+ '</td> </tr>';
+															
+															
+															//Changes asked by Priyanka Total Fund Value
+															try{
+																if(policy_data.startsWith("1000")){
+																	total_val = Number(total_val) + parseFloat(data.fund_details[index].total_fund_value);
+																}
+															}
+															catch(err){
+																
+															}
+												});
+												
+												
+								//Changes asked by Priyanka Total Fund Value
+								
+								let display_total = total_val.toFixed(2);
+								try{
+									if(policy_data.startsWith("1000") && data.fund_details.length >0){
+										trHTML2 += '<tr> <td scope="row">'
+												+ '' //lead_no
+												+ '</td> <td scope="row">'
+												+ '' //mode
+												+ '</td> <td>'
+												+ ''//status
+												+ '</span></td> <td>'
+												+ 'TOTAL' //expected_date_closure
+												+ '</td> <td>'
+												+  display_total//expected_date_closure
+												+ '</td> </tr>';
+									}
+								}catch(err){}
+
+									
+								$('#funddtls').append(trHTML2);
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+
+								loaderToggle('false');
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+
+				}
+				
+
+				function fund_detailsOpus(value){
+
+				policy_data = document.getElementById("policy_val").value;
+				//LF-583
+				var lead_no = document.getElementById("lead_val").value ;
+				var app_no  = document.getElementById("app_val").value ;
+				document.getElementById("tab_selected").value="fund_details";
+
+				var requestData1 = {
+					"policy_no": policy_data,
+					"user_name": "",
+					"module_name": "CFU",
+					"param": "FUND_DTLS",
+					"appln_no": app_no,
+					"lead_no" : lead_no,
+					"request_source":"LMS"
+				};
+
+				if(value=="truee"){
+					loaderToggle(true);
+				}
+
+				console.log("Json Test: >>>> " + JSON.stringify(requestData1));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtilWebsales/opusgetlmsdtls",
+							//url : window.location.origin+'/BalicLmsUtilWebsales/getLimitedLms',
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData1),
+							success : function(data) {
+								var trHTML2 = '';
+
+								try{
+
+								
+								$('#funddtls').empty();
+								var total_val = 0;
+								
+								
+								$
+										.each(
+												data.fund_details,
+												function(index, value) {
+													
+													trHTML2 += '<tr> <td scope="row">'
+															+ data.fund_details[index].fund_name //lead_no
+															+ '</td> <td scope="row">'
+															+ data.fund_details[index].appointment_perc //mode
+															+ '</td> <td>'
+															+ data.fund_details[index].last_bid_price //status
+															+ '</span></td> <td>'
+															+ data.fund_details[index].units //expected_date_closure
+															+ '</td> <td>'
+															+ data.fund_details[index].acc_value //expected_date_closure
+															+ '</td> </tr>';
+															
+															
+															//Changes asked by Priyanka Total Fund Value
+															try{
+																if(policy_data.startsWith("1000")){
+																	total_val = Number(total_val) + parseFloat(data.fund_details[index].acc_value);
+																}
+															}
+															catch(err){
+																
+															}
+												});
+												
+												
+								//Changes asked by Priyanka Total Fund Value
+								
+								let display_total = total_val.toFixed(2);
+								try{
+									if(policy_data.startsWith("1000") && data.fund_details.length >0){
+										trHTML2 += '<tr> <td scope="row">'
+												+ '' //lead_no
+												+ '</td> <td scope="row">'
+												+ '' //mode
+												+ '</td> <td>'
+												+ ''//status
+												+ '</span></td> <td>'
+												+ 'TOTAL' //expected_date_closure
+												+ '</td> <td>'
+												+  display_total//expected_date_closure
+												+ '</td> </tr>';
+									}
+								}catch(err){}
+
+									
+								$('#funddtls').append(trHTML2);
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+
+								loaderToggle('false');
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+
+				}
+
+				function cover_details(value){
+
+				policy_data = document.getElementById("policy_val").value;
+				//LF-583
+				var lead_no = document.getElementById("lead_val").value ;
+				var app_no  = document.getElementById("app_val").value ;
+				document.getElementById("tab_selected").value="cover_details";
+
+				var requestData1 = {
+					"policy_no": policy_data,
+					"user_name": "",
+					"module_name": "CFU",
+					"param": "COVER_DTLS",
+					"appln_no": app_no,
+					"lead_no" : lead_no,
+					"request_source":"LMS"
+				};
+
+				if(value=="truee"){
+					loaderToggle(true);
+				}
+
+				console.log("Json Test: >>>> " + JSON.stringify(requestData1));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtilWebsales/opusgetlmsdtls",
+							//url : window.location.origin+'/BalicLmsUtilWebsales/getLimitedLms',
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData1),
+							success : function(data) {
+								var trHTML2 = '';
+
+								
+								$('#coverdtls').empty();
+
+								try{
+								
+								
+								$
+										.each(
+												data.cover_details,
+												function(index, value) {
+													
+													trHTML2 += '<tr> <td scope="row">'
+															+ data.cover_details[index].cover_code //lead_no
+															+ '</td> <td scope="row">'
+															+ data.cover_details[index].cover_description //mode
+															+ '</td> <td>'
+															+ data.cover_details[index].cover_status_date //status
+															+ '</span></td> <td>'
+															+ data.cover_details[index].sum_assured //expected_date_closure
+															+ '</td> <td>'
+															+ data.cover_details[index].benefit_term //expected_date_closure
+															+ '</td> <td>'
+															+ data.cover_details[index].premium_term //expected_date_closure
+															+ '</td> <td>'
+															+ data.cover_details[index].entry_age //expected_date_closure
+															+ '</td> </tr>';
+
+															
+												});
+
+									
+								$('#coverdtls').append(trHTML2);
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+
+								loaderToggle('false');
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+
+				}
+
+				function other_details(value){
+
+				policy_data = document.getElementById("policy_val").value;
+				document.getElementById("tab_selected").value="Other";
+
+				var requestData1 = {
+					"policy_no": policy_data,
+					"user_name": "",
+					"module_name": "CFU",
+					"param": "OTHER_DTLS",
+					"appln_no": "",
+					"lead_no" : "",
+					"request_source":"LMS"
+				};
+
+				if(value=="truee"){
+					loaderToggle(true);
+				}
+				console.log("Json Test: >>>> " + JSON.stringify(requestData1));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtilWebsales/opusgetlmsdtls",
+							//url : window.location.origin+'/BalicLmsUtilWebsales/getOtherLms',
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData1),
+							success : function(data) {
+								var trHTML2 = '';
+
+								
+								$('#otherdtls').empty();
+								$('#otherdtls2').empty();
+
+								try{
+								
+								
+								
+								
+													
+													trHTML2 += '<tr> <td >'
+															+ data.other_details.dom //lead_no changefix12April
+															+ '</td> <td >'
+															+ data.other_details.premium_due //mode changefix12April
+															+ '</td> <td>'
+															+ data.other_details.fup //status changefix12April
+															+ '</td> <td>'
+															+ data.other_details.surrender_value //expected_date_closure changefix12April
+															+ '</td> <td>'
+															+ data.other_details.amv //expected_date_closure changefix12April
+															+ '</td> <td>'
+															+ data.other_details.maturity_value //expected_date_closure changefix12April
+															+ '</td> </tr>';
+
+															//alert(data.policyOtherDtls.stringval1);
+
+															
+												
+
+									
+								$('#otherdtls').append(trHTML2);
+								$('#otherdtls2').append(trHTML2);
+
+								//AssignmentDetails data populate policyAssignDtls
+
+								document.getElementById('form_name25').value = data.assignee_details.assignment_cpid;//assignment cp id changefix12April
+								document.getElementById('form_name26').value = data.assignee_details.beneficiary_name;//beneficiary name changefix12April
+								document.getElementById('form_name27').value = data.assignee_details.assignment_type;//assignment type changefix12April
+
+								document.getElementById('form_name42').value = data.assignee_details.assignment_cpid;//assignment cp id changefix12April
+								document.getElementById('form_name43').value = data.assignee_details.beneficiary_name;//beneficiary name changefix12April
+								document.getElementById('form_name44').value = data.assignee_details.assignment_type;//assignment type changefix12April
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+
+								loaderToggle('false');
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+
+				}
+
+				function complaint_details(value){
+				policy_data = document.getElementById("policy_val").value;
+				//LF-583
+				var lead_no = document.getElementById("lead_val").value ;
+				var app_no  = document.getElementById("app_val").value ;
+				document.getElementById("tab_selected").value="complaint_details";
+
+				var requestData1 = {
+					"policy_no": policy_data,
+					"user_name": "",
+					"module_name": "CFU",
+					"param": "REQUEST_DTLS",
+					"appln_no": app_no,
+					"lead_no" : lead_no,
+					"request_source":"LMS"
+				};
+
+				if(value=="truee"){
+					loaderToggle(true);
+				}
+
+				console.log("Json Test: >>>> " + JSON.stringify(requestData1));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtilWebsales/opusgetlmsdtls", //changefix12April
+							//url : window.location.origin+'/BalicLmsUtilWebsales/getLimitedLms',
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData1),
+							success : function(data) {
+								var trHTML4 = '';
+
+								
+								$('#complaintdtls').empty();
+								try{
+								
+								
+								$
+										.each(
+												data.complaint_details,
+												function(index, value) {
+													
+													trHTML4 += '<tr> <td scope="row">'
+															+ data.complaint_details[index].branch_code //lead_no
+															+ '</td> <td scope="row">'
+															+ data.complaint_details[index].request_no //mode
+															+ '</td> <td>'
+															+ data.complaint_details[index].request_date //status
+															+ '</span></td> <td>'
+															+ data.complaint_details[index].request_description //expected_date_closure
+															+ '</td> <td>'
+															+ data.complaint_details[index].mobile_no //expected_date_closure
+															+ '</td> <td>'
+															+ data.complaint_details[index].user_comment //expected_date_closure
+															+ '</td> <td>'
+															+ data.complaint_details[index].request_status //expected_date_closure
+															+ '</td> <td>'
+															+ data.complaint_details[index].flc_reason //expected_date_closure
+															+ '</td> </tr>';
+
+															
+												});
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+
+									
+								$('#complaintdtls').append(trHTML4);
+
+								loaderToggle('false');
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+
+				}
+
+				function loan_details(value){
+				
+				
+				policy_data = document.getElementById("policy_val").value;
+				//LF-583
+				var lead_no = document.getElementById("lead_val").value ;
+				var app_no  = document.getElementById("app_val").value ;
+				document.getElementById("tab_selected").value="loan_details";
+
+				var requestData1 = {
+					"policy_no": policy_data,
+					"user_name": "",
+					"module_name": "CFU",
+					"param": "LOAN_DTLS",
+					"appln_no": app_no,
+					"lead_no" : lead_no,
+					"request_source":"LMS"
+				};
+
+				if(value=="truee"){
+					loaderToggle(true);
+				}
+				console.log("Json Test: >>>> " + JSON.stringify(requestData1));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtilWebsales/opusgetlmsdtls",
+							//url : window.location.origin+'/BalicLmsUtilWebsales/getLimitedLms',
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData1),
+							success : function(data) {
+								
+
+								//loan details
+
+								try{
+
+
+								
+								document.getElementById('form_name38').value = data.loan_details.max_loan_limit;
+								document.getElementById('form_name39').value = data.loan_details.quotation_valid_upto;
+								document.getElementById('form_name40').value = data.loan_details.policy_loan;
+								document.getElementById('form_name41').value = data.loan_details.interest_loan;
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+
+
+								loaderToggle('false');
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+
+				}
+
+
+				function agent_details(value){
+
+				policy_data = document.getElementById("policy_val").value;
+				var lead_no = document.getElementById("lead_val").value ;
+				var app_no  = document.getElementById("app_val").value ;
+				document.getElementById("tab_selected").value="agent_details";
+
+				var requestData1 = {
+					"policy_no": policy_data,
+					"user_name": "",
+					"module_name": "CFU",
+					"param": "AGENT_DETAILS",
+					"appln_no": app_no,
+					"lead_no" : lead_no,
+					"request_source":"LMS"
+				};
+				if(value=="truee"){
+					loaderToggle(true);
+				}
+
+				console.log("Json Test: >>>> " + JSON.stringify(requestData1));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtilWebsales/opusgetlmsdtls",
+							//url : window.location.origin+'/BalicLmsUtilWebsales/getLimitedLms',
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData1),
+							success : function(data) {
+								var trHTML3 = '';
+
+								
+								$('#agentdtls').empty();
+
+								try{
+
+
+								
+								
+								$
+										.each(
+												data.agent_details,
+												function(index, value) {
+													
+													trHTML3 += '<tr> <td scope="row">'
+															+ data.agent_details[index].agent_code //lead_no
+															+ '</td> <td scope="row">'
+															+ data.agent_details[index].agent_name //mode
+															+ '</td> <td>'
+															+ data.agent_details[index].branch_code //status
+															+ '</span></td> <td>'
+															+ data.agent_details[index].stm_code //expected_date_closure
+															+ '</td> <td>'
+															+ data.agent_details[index].stm_name //expected_date_closure
+															+ '</td> <td>'
+															+ data.agent_details[index].status //expected_date_closure changefix12April
+															+ '</td> <td>'
+															+ data.agent_details[index].address //expected_date_closure changefix12April
+															+ '</td> <td>'
+															+ data.agent_details[index].phone //expected_date_closure changefix12April
+															+ '</td> <td>'
+															+ data.agent_details[index].unit_code //expected_date_closure //LF-691
+															+ '</td> </tr>';
+
+															
+												});
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+
+									
+								$('#agentdtls').append(trHTML3);
+
+								loaderToggle('false');
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+
+				}
+				
+				
+
+
+
+				function fetch_data(policy_no, user_name, module_name){
+					alert(policy_no);
+				}
+
+				function fetch_policy_details(policy_no, user_name, module_name){
+
+					loaderToggle(true);
+
+					
+					document.getElementById("policy_val").value = policy_no;
+					//LF-583
+					var lead_no = document.getElementById("lead_val").value ;
+					var app_no  = document.getElementById("app_val").value ;
+
+					
+
+					jQuery.support.cors = true;
+				var requestData = {
+					"policy_no": policy_no,
+					"user_name": "350050",
+					"module_name": "WALKIN",
+					"param": "POLICY_DTLS",
+					"appln_no": app_no,
+					"lead_no" : lead_no,
+					"request_source":"LMS"
+				};
+
+				console.log("Json Test: >>>> " + JSON.stringify(requestData));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtilWebsales/opusgetlmsdtls",
+							//url : window.location.origin+'/BalicLmsUtilWebsales/getLimitedLms',
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData),
+							success : function(data) {
+								
+								
+								try{
+									if(data.Status == "Failure"){
+									alert("Unable to Get Policy Data. Kindly Contact NGIN-Team !");
+								}
+								}catch(err){
+									console.log(err.message);
+									
+								}
+
+
+								try{
+
+								document.getElementById('form_name1').value = policy_no;
+								document.getElementById('form_name2').value = data.policy_details.sum_assured;//sum assured
+								document.getElementById('form_name3').value = data.policy_details.premium_term;//premium term
+								document.getElementById('form_name4').value = data.policy_details.policy_holder_name;//policy holder name
+								document.getElementById('form_name5').value = data.policy_details.policy_holder_dob;//policy holder dob
+								document.getElementById('form_name6').value = data.policy_details.insured_person_name;//insured person name
+								document.getElementById('form_name7').value = data.policy_details.insured_person_dob;//insured person dob
+								document.getElementById('form_name8').value = data.policy_details.nominee_name;//nominee name
+								document.getElementById('form_name9').value = data.policy_details.nominee_dob;//nominee dob
+								document.getElementById('form_name10').value = data.policy_details.ip_relation_with;//ip relation with
+								document.getElementById('form_name11').value = data.policy_details.installment_premium;//installment premium
+								document.getElementById('form_name12').value = data.policy_details.product_name;//product name
+								document.getElementById('form_name13').value = data.policy_details.date_of_commecement;//date of commecement
+								document.getElementById('form_name14').value = data.policy_details.renewal_due_date;//renewal due date
+								document.getElementById('form_name15').value = data.policy_details.policy_status;//policy status
+								document.getElementById('form_name16').value = data.address_details.total_suspense_amount;//total suspense amount
+								document.getElementById('form_name17').value = data.address_details.branch_code;//branch code
+								document.getElementById('form_name18').value = data.policy_details.bonus_amount;//bonus amount  -- changefix12April;//bonus amount
+								document.getElementById('form_name19').value = data.policy_details.benefit_term;//benefit term
+								document.getElementById('form_name20').value = data.policy_details.booking_frequency;//booking frequency
+								document.getElementById('form_name21').value = data.address_details.product_code;//product code
+								document.getElementById('form_name22').value = data.address_details.policy_holder_cp_id;//policy holders CP id
+								
+								//Asked By NIdhi Jain
+								if(data.address_details.dnd_status== null || data.address_details.dnd_status == ""){
+									document.getElementById('form_name23').value = "Not Applicable";//DND/NDNC Status
+								}else{
+									document.getElementById('form_name23').value = data.address_details.dnd_status;
+								}
+								
+								if(data.policy_details.unclaimed_value == null || data.policy_details.unclaimed_value == ""){
+									document.getElementById('form_name24').value = "0";//unclaimed value
+								}else{
+									document.getElementById('form_name24').value =data.policy_details.unclaimed_value;
+								}
+								
+								//document.getElementById('form_name23').value = data.address_details.dnd_status;//DND/NDNC Status
+								//document.getElementById('form_name24').value = data.policy_details.unclaimed_value;//unclaimed value
+
+								//Address Details
+								document.getElementById('form_name28').value = data.address_details.address_line_1;//address line 1
+								document.getElementById('form_name29').value = data.address_details.address_line_2;//address line 2
+								document.getElementById('form_name30').value = data.address_details.telephone;//telephone
+								document.getElementById('form_name31').value = data.address_details.mobile_no;//mobile number
+								document.getElementById('form_name32').value = data.address_details.fax;//fax
+								document.getElementById('form_name33').value = data.address_details.email;//email id 
+								document.getElementById('form_name34').value = data.address_details.pincode;//pincode 
+								document.getElementById('form_name35').value = data.address_details.address_line_3;//address 3
+								document.getElementById('form_name36').value = data.address_details.address_line_4;//address 4
+								document.getElementById('form_name37').value = data.address_details.address_line_5;//address 5
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+
+
+
+				var requestData1 = {
+					"policy_no": policy_no,
+					"user_name": "350050",
+					"module_name": "WALKIN",
+					"param": "OTHER_POLICY",
+					"appln_no": app_no,
+					"lead_no" : lead_no,
+					"request_source":"LMS"
+				};
+
+				console.log("Json Test: >>>> " + JSON.stringify(requestData1));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtilWebsales/opusgetlmsdtls",
+							//url : window.location.origin+'/BalicLmsUtilWebsales/getLimitedLms',
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData1),
+							success : function(data) {
+								var trHTML1 = '';
+								var trHTML2 = '';
+								var trHTML3 = '';
+								var trHTML4 = '';
+
+								$('#weeklyReviewRh').empty();
+								try{
+
+								$
+										.each(
+												data.others_policy_tab,
+												function(index, value) {
+													let classname = datatrigger(data.others_policy_tab[index].policy_status);
+													let policy_no_data = data.others_policy_tab[index].policy_reference_no.toString();
+													console.log("Json Data policy_no: >>>> " + policy_no_data);
+													trHTML1 += '<tr> <td style="font-style: italic; color: #008CBA;text-decoration: underline;" class="policyHolderClick"  onclick="fetch_policy_details(\''+policy_no_data+'\','+ user_name + ',\''  + module_name + '\')">'
+															+ data.others_policy_tab[index].policy_reference_no //lead_no
+															+ '</td> <td style = "text-decoration: none;">'
+															+ data.others_policy_tab[index].doc //mode
+															+ '</td> <td><span class="cell ' +classname+'">'
+															+ data.others_policy_tab[index].policy_status //status
+															+ '</span></td> <td style = "text-decoration: none;">'
+															+ data.others_policy_tab[index].sum_assured //expected_date_closure
+															+ '</td> <td style = "text-decoration: none;">'
+															+ data.others_policy_tab[index].full_term_premium //expected_date_closure
+															+ '</td> <td style = "text-decoration: none;">'
+															+ data.others_policy_tab[index].premium_amount //expected_date_closure
+															+ '</td> </tr>';
+
+															//datatrigger();
+															sessionStorage.setItem(data.others_policy_tab[index].policy_reference_no,data.others_policy_tab[index].source);
+												});
+								
+
+
+								
+								$('#weeklyReviewRh').append(trHTML1);
+								
+								if(policy_no == null || policy_no ==""){
+									if(data.others_policy_tab.length>=1){
+										var module_name = atob(getParameterByName('p_module_name'));
+										var user_name = atob(getParameterByName('p_user_name'));
+										var policy_data_val = data.others_policy_tab[0].stringval1.toString();
+										fetch_policy_details(policy_data_val,user_name,module_name);
+										return;
+									}
+								}
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+								
+								
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+
+						var requestData2 = {
+					"policy_no": policy_no,
+					"user_name": "350050",
+					"module_name": "WALKIN",
+					"param": "REQUEST_DTLS",
+					"appln_no": app_no,
+					"lead_no" : lead_no,
+					"request_source":"LMS"
+				}
+
+				
+
+				console.log("Json Test: >>>> " + JSON.stringify(requestData2));
+				$
+						.ajax({
+							type : "POST",
+							url : "https://sales.bajajlife.com/BalicLmsUtilWebsales/opusgetlmsdtls",
+							//url : window.location.origin+'/BalicLmsUtilWebsales/getLimitedLms',
+							crossDomain : true,
+							crossOrigin : true,
+							mode : "cors",
+							headers : {
+								"Content-Type" : "application/json",
+								"Accept" : "application/json",
+								"Access-Control-Allow-Origin" : "*",
+								"Access-Control-Allow-Methods" : "GET, PUT, POST",
+								"Access-Control-Allow-Headers" : "Origin, X-Requested-With, Content-Type, Accept"
+							},
+							dataType : "json",
+							data : JSON.stringify(requestData2),
+							success : function(data) {
+								var trHTML4 = '';
+
+								
+								$('#complaintdtls').empty();
+
+								try{
+								
+								
+								$
+										.each(
+												data.complaint_details,
+												function(index, value) {
+													
+													trHTML4 += '<tr> <td scope="row">'
+															+ data.complaint_details[index].branch_code //lead_no
+															+ '</td> <td scope="row">'
+															+ data.complaint_details[index].request_no //mode
+															+ '</td> <td>'
+															+ data.complaint_details[index].request_date //status
+															+ '</span></td> <td>'
+															+ data.complaint_details[index].request_description //expected_date_closure
+															+ '</td> <td>'
+															+ data.complaint_details[index].mobile_no //expected_date_closure
+															+ '</td> <td>'
+															+ data.complaint_details[index].user_comment //expected_date_closure
+															+ '</td> <td>'
+															+ data.complaint_details[index].request_status //expected_date_closure
+															+ '</td> <td>'
+															+ data.complaint_details[index].flc_reason //expected_date_closure --changefix12April
+															+ '</td> </tr>';
+
+															
+												});
+
+									
+								$('#complaintdtls').append(trHTML4);
+
+								}
+									catch(err) {
+										console.log(err.message);
+								}
+
+								var tab_selected = document.getElementById("tab_selected").value;
+								
+								if(tab_selected=="fund_details"){
+									fund_details("false");
+								}else if(tab_selected=="cover_details"){
+									cover_details("false");
+								}else if(tab_selected=="Other"){
+									other_details("false");
+								}else if(tab_selected=="complaint_details"){
+									complaint_details("false");
+								}else if(tab_selected=="loan_details"){
+									loan_details("false");
+								}else if(tab_selected=="agent_details"){
+									agent_details("false");
+								}else{
+
+								loaderToggle('false');
+								}
+							},
+							error : function(jqXHR, textStatus, errorThrown) {
+
+								loaderToggle('false');
+								console.log("error from ws"
+										+ jqXHR.responseText + textStatus
+										+ errorThrown);
+								alert("error from ws" + jqXHR.responseText
+										+ textStatus + errorThrown);
+							}
+						});
+						
+						//agent_details_test();
+
+
+				}
+
+// Compile and run this code and see if it is easy to use F12 for developer tools or use the context menu to inspect an element
+var addHandler = function (element, type, handler) {
+	if (element.addEventListener) {
+		element.addEventListener(type, handler, false);
+	} else if (element.attachEvent) {
+		element.attachEvent("on" + type, handler);
+	} else {
+		element["on" + type] = handler;
+	}
+};
+
+var preventDefault = function (event) {
+	if (event.preventDefault) {
+		event.preventDefault();
+	} else {
+		event.returnValue = false;
+	}
+};
+
+addHandler(window, "contextmenu", function (event) {
+	preventDefault(event);
+});
+document.onkeydown = function (event) {
+	if (event.keyCode == 123) { // Prevent F12
+		return false;
+	}
+	else if (event.ctrlKey && event.shiftKey && event.keyCode == 73) { // Prevent Ctrl+Shift+I        
+		return false;
+	}else if (event.ctrlKey && event.shiftKey && event.keyCode == 67) { // Prevent Ctrl+Shift+I        
+		return false;
+	}
+};
+
+				window.onload = function () {
+var keyData = sessionStorage.getItem("key_enc");
+
+
+if(keyData==null){
+	window.location = "../views/signin.jsp";
+}else{
+if(keyData!="" || keyData!=null){
+
+					var policy_no = atob(getParameterByName('P_POLICY_NO'));
+					var module_name = atob(getParameterByName('p_module_name'));
+					var user_name = atob(getParameterByName('p_user_name'));
+					var param = atob(getParameterByName('p_param'));
+					
+					//LF-583
+					var lead_no = "";
+					var app_no = "";
+					
+					try{
+						if(getParameterByName('lead_no') == null){
+							lead_no = "";
+						}else{
+							lead_no = atob(getParameterByName('lead_no'));
+						}
+					}catch(err){
+						lead_no = "";
+					}
+					
+					try{
+						if(getParameterByName('app_no') == null){
+							app_no = "";
+						}else{
+							app_no = atob(getParameterByName('app_no'));
+						}
+					}catch(err){
+						
+						app_no = "";
+					}
+
+					document.getElementById("policy_val").value = policy_no
+					//LF-583
+					document.getElementById("lead_val").value = lead_no;
+					document.getElementById("app_val").value = app_no;
+					
+					
+					//Agency MDP user Feedbaack
+					var today = new Date();
+					var dd = String(today.getDate()).padStart(2, '0');
+					var mm = String(today.getMonth() + 1).padStart(2, '0'); //January is 0!
+					var yyyy = today.getFullYear();
+
+					today = dd + '/' + mm + '/' + yyyy;
+
+					// This arrangement can be altered based on how we want the date's format to appear.
+					document.getElementById("LastBusinessDay").innerHTML = "As on "+today+" (Last Business Day)";
+
+					fetch_policy_details(policy_no,user_name,module_name);
+
+		}else{
+	window.location = "../views/psf_update-lead.jsp";
+	
+}
+}		
+				
+				
+				//alert(date);
+				//https://webtracker.bajajallianz.com/baliclms/LMS-Portal/getpolicy_detailsExt.do?P_POLICY_NO=0310386777&p_module_name=WALKIN&p_user_name=350050&p_param=POLICY_DTLS
+	
+
+				
+				
+				}
+
+				
+				</script>
+
+			</body>
+
+			</html>
